@@ -17,3 +17,11 @@ Change of line is the hardest to detect but not less useful at that. You can sti
 Line changes may help to guess at what line the car currently is and collect information about total count of lines at this part of road. If we know what line the car is occupying we can calculate traffic jams on separate lines and suggest driver to take other line.
 
 Overtake is one more maneuver that seems to be detectable. Overtake is like obstacle avoidance but more smooth and is usually accompanied with the increase of speed (positive frontal acceleration).
+
+## How can it be implemented?
+
+One guess is that it can be done with a neural network that first learns with supervised learning on events from real life and then processes data from sensors in realtime.
+
+![](https://github.com/blindmotion/docs/blob/master/pics/methodology.JPG)
+
+For instance it may have n inputs that are mapped to sensors data for some period. The algorithm goes through data to check whether given part of it can be classified as one of the events.

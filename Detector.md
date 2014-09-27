@@ -11,3 +11,9 @@ Turn detection by means of sensors may be very useful on low speeds or when a ca
 Obstacle avoidance seems to be harder to classify than turns, but still it's a solvable problem. Whenever it occurs a car changes its direction very quickly. Those changes are accompanied with lateral acceleration on the accelerometer sensor and corresponding activity on the gyroscope.
 Obstacle avoidance may be useful to detect accidents and road potholes. Distributed information about these events can help to automatically set road accidents in navigation software.
 
+![](https://github.com/blindmotion/docs/blob/master/pics/line_change.JPG)
+
+Change of line is the hardest to detect but not less useful at that. You can still detect the change because at the start and the end of maneuver the car usually turns slightly stronger. It can be seen on the charts. However in contrast to the previous ones line changes are likely to not be always detectable, since to maneuver may be just very gentle.
+Line changes may help to guess at what line the car currently is and collect information about total count of lines at this part of road. If we know what line the car is occupying we can calculate traffic jams on separate lines and suggest driver to take other line.
+
+Overtake is one more maneuver that seems to be detectable. Overtake is like obstacle avoidance but more smooth and is usually accompanied with the increase of speed (positive frontal acceleration).

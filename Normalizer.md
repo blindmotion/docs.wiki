@@ -14,3 +14,5 @@ The data will be normalized to the following state:
 * Z - is the axis perpendicular to the Earth, positive vector is directed to the center of Earth
 * Y - is the axis parallel to the Earth. Positive vector direction equals the direction of car speed vector
 * X - is the axis parallel to the Earth. Positive vector is perpendicular to the Y vector (car direction) and has 90 degrees angle clockwise relative to it.
+
+At the first glance, the algorithm must not always try to adapt to the changing position of a phone. It should correct the position once in a time and then just fix it for a while. Otherwise any acceleration will cause the algorithm to change its vectors.

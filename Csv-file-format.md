@@ -7,19 +7,19 @@ action;time;excel time;action type;health;status;charge;plug;level [%];voltage;t
 
 ## Sensors
 
-01 accelerometer
-02 magnetic field
-03 orientation
-04 gyroscope
-05 light
-06 pressure
-07 temperature
-08 proximity
-09 gravity
-10 linear acceleration
-11 rotation
-12 rel. humidity
-13 abm.temperature
+* 01 accelerometer
+* 02 magnetic field
+* 03 orientation
+* 04 gyroscope
+* 05 light
+* 06 pressure
+* 07 temperature
+* 08 proximity
+* 09 gravity
+* 10 linear acceleration
+* 11 rotation
+* 12 rel. humidity
+* 13 abm.temperature
 
 ## Data Sample
 

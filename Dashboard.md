@@ -18,7 +18,6 @@ A preprocessor example (multiplies all accelerometer values by 1.5 and gyro by 1
 ``` coffeescript
 window.dataPreprocessor = (data) =>
     for el in data
-        excelTime = el[2]
 
         switch el[0]
             when 1 #accelerometer

@@ -4,7 +4,7 @@ It would be convenient if charts support zoom, scrolling and other cool features
 
 It seems like the best way to implement it is to create a html5 web page with embedded video player and some third party javascript library that works with charts.
 
-![](https://github.com/blindmotion/docs/blob/master/pics/dashboard.jpg)
+![](https://github.com/blindmotion/docs/blob/master/pics/dashboard.png)
 
 The charts should be able to display several sensors at a time. A great feature would be the ability to use javascript prefilter to data. For example if moving average is required for data a user can write his own prefilter that will do the work.
 

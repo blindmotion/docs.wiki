@@ -11,7 +11,7 @@ The chart will show data as soon as you upload srt (Subtitles file) for the vide
 Once everything is set up you can now view video and data for it. Double clicking on chart will play video at the very same moment, where the chart was clicked. You can zoom and scroll chart as you wish.
 
 Additionaly you are able to create a preprocessor for the data if you wish to display say moving average of the gyroscope sensor. You cannot modify the number of axes displayes: x,y,z for accelerometer and gyroscope and one axis for speed, but you can change the values of those axis.
-The preprocessor will get only data for the interval selected. It is programmed in [CoffeeScript](http://coffeescript.org/).
+The preprocessor will get only data for the interval selected. It is programmed in [CoffeeScript](//coffeescript.org/).
 
 A preprocessor example (multiplies all accelerometer values by 1.5 and gyro by 1.2):
 

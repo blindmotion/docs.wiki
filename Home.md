@@ -4,3 +4,8 @@ Blind Motion Project is a project that aims to use data from sensors common for 
 
 ## Roadmap
 ![](https://github.com/blindmotion/docs/blob/master/pics/roadmap.png)
+
+## Thanks to:
+![](https://github.com/blindmotion/docs/blob/master/pics/yandex_eng_logo-120.png)
+
+![](https://github.com/blindmotion/docs/blob/master/pics/csc_logo.png)

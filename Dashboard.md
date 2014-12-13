@@ -35,3 +35,10 @@ window.dataPreprocessor = (data) =>
 ```
 
 Dashboard should work in any modern browser, however we recommend to use browser on the base of Chromium because it works faster.
+
+### Hotkeys
+s - pause/resume video
+a - rewind back
+d - rewind forward
+
+Hotkeys work only when event target is body. If it does not work, click somewhere on the page.

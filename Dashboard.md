@@ -38,7 +38,9 @@ Dashboard should work in any modern browser, however we recommend to use browser
 
 ### Hotkeys
 s - pause/resume video
+
 a - rewind back
+
 d - rewind forward
 
 Hotkeys work only when event target is body. If it does not work, click somewhere on the page.

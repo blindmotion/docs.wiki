@@ -49,7 +49,11 @@ Hotkeys work only when event target is body. If it does not work, click somewher
 
 A user can create training set with the help of dashboard. It means he can record events and save it in json format for further training of model.
 
-To do it he first needs to load video and srt files. After it event capturing panel will be activated. At the end we will get a list of events. Each event represents the following structure:
+To do it he first needs to load video and srt files. After it event capturing panel will be activated.
+
+![](https://github.com/blindmotion/docs/blob/master/pics/events_export.png)
+
+At the end we will get a list of events. Each event represents the following structure:
 ```
 {
 type int

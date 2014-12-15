@@ -44,3 +44,22 @@ a - rewind back
 d - rewind forward
 
 Hotkeys work only when event target is body. If it does not work, click somewhere on the page.
+
+### Instruments to create a training set
+
+A user can create training set with the help of dashboard. It means he can record events and save it in json format for further training of model.
+
+To do it he first needs to load video and srt files. After it event capturing panel will be activated. At the end we will get a list of events. Each event represents the following structure:
+```
+{
+type int
+direction int
+start time
+end time
+}
+```
+
+To start capturing an event a user presses W, the right panel will be activated with ability to select the type of event and the direction of event. After they are selected, the save button will become visible. The start time is fixed when W is pressed, the end time will be fixed and the event will be saved after ENTER press. You can cancel capture of specific event at any time pressing ESC.
+
+When you captured all events you wanted and reached the end of the video, then press E to export all data as a json file. The file name will be as same as the name of the video + json resolution.
+You can reset all captured events at any time by pressing R. After export action the events will be reset too.

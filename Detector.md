@@ -1,4 +1,4 @@
-The goal of detector is to find turns, line changes, overtakes, obstacle avoidance of vehicle only on the base of mobile phone sensors. The detector should be able to classify those events in real time working on a handset.
+The goal of detector is to find turns, traffic lane changes, overtakes, obstacle avoidance of vehicle only on the base of mobile phone sensors. The detector should be able to classify those events in real time working on a handset.
 Most likely the implementation will be a neural network trained with supervised learning. The telemetry of car will be processed on the stage of learning with the above events pointed out manually by a man.
 
 ## Turn
@@ -15,12 +15,12 @@ Turn detection by means of sensors may be very useful on low speeds or when a ca
 Obstacle avoidance seems to be harder to classify than turns, but still it's a solvable problem. Whenever it occurs a car changes its direction very quickly. Those changes are accompanied with lateral acceleration on the accelerometer sensor and corresponding activity on the gyroscope.
 Obstacle avoidance may be useful to detect accidents and road potholes. Distributed information about these events can help to automatically set road accidents in navigation software.
 
-## Change of line
+## Change of traffic lane
 
 ![](https://github.com/blindmotion/docs/blob/master/pics/line_change.JPG)
 
-Change of line is the hardest to detect but not less useful at that. You can still detect the change because at the start and the end of maneuver the car usually turns slightly stronger. It can be seen on the charts. However in contrast to the previous ones line changes are likely to not be always detectable, since to maneuver may be just very gentle.
-Line changes may help to guess at what line the car currently is and collect information about total count of lines at this part of road. If we know what line the car is occupying we can calculate traffic jams on separate lines and suggest driver to take other line.
+Change of line is the hardest to detect but not less useful at that. You can still detect the change because at the start and the end of maneuver the car usually turns slightly stronger. It can be seen on the charts. However in contrast to the previous ones lane changes are likely to not be always detectable, since to maneuver may be just very gentle.
+Lane changes may help to guess at what line the car currently is and collect information about total count of lanes at this part of road. If we know what lane the car is occupying we can calculate traffic jams on separate lanes and suggest driver to take other lane.
 
 ## Overtake
 

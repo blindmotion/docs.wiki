@@ -1,6 +1,6 @@
 # Generate smooth normalized data from raw data
 
-At first we have raw data here in the Sensors directorya
+At first we have raw data here in the Sensors directory
 
 [https://yadi.sk/d/NJSeeOk5bYm7V](https://yadi.sk/d/NJSeeOk5bYm7V)
 
